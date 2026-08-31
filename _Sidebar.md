@@ -1,4 +1,12 @@
 - [How to install the extension](https://github.com/helloyanis/age-verification-bypass/wiki/Installation)
 - [How to use the extension](https://github.com/helloyanis/age-verification-bypass/wiki/Usage)
 - Website specific information :
-    - AliExpress
+    - ✳️ **[AgeChecker.net](https://agechecker.net/demo)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/agechecker.net)
+    - ✳️ **[AgeGO](https://agego.com)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/agego)
+    - ✳️ **[AgeVerif.com](https://demo.ageverif.com/)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/ageverif.com)
+    - ✅ **[AliExpress](https://aliexpress.com/)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/aliexpress)
+    - ✅ **[Bluesky](https://bsky.app)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/bsky)
+    - ✳️ **[Reddit](https://reddit.com)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/reddit)
+    - ✅ **[Spankbang](https://spankbang.com)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/spankbang)
+    - ❗ **[Veriff](https://veriff.com)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/veriff)
+    - ❌ **[X/Twitter](https://x.com)** (In progress, soon maybe!)

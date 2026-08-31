@@ -8,6 +8,8 @@ Gecko browser include [Firefox](https://www.firefox.com), [Librewolf](https://li
 > [!IMPORTANT]  
 > This add-on **ONLY WORKS** with gecko browsers! Chromium browsers (Chrome, Edge, Brave, Opera...) don't have the right APIs for extensions that I use in this one! So you can sideload them but the add-on will never trigger.
 
+---
+
 ## Method 1 (Easy) : Get from the store
 - Go to the [add-on's store page](https://addons.mozilla.org/addon/age-verification-bypass?utm_source=github_readme)
 - Click on the big `Add to Firefox` button
@@ -17,6 +19,8 @@ Gecko browser include [Firefox](https://www.firefox.com), [Librewolf](https://li
 
 - Allow access in private browsing if that's what you will use
 - Done! The extension is installed!
+
+---
 
 ## Method 2 (Medium) : Get from GitHub releases
 
@@ -29,7 +33,9 @@ Gecko browser include [Firefox](https://www.firefox.com), [Librewolf](https://li
 - Allow access in private browsing if that's what you will use
 - Done! The extension is installed!
 
-# Method 3 (Medium ~ Hard) : Sideload it
+---
+
+## Method 3 (Medium ~ Hard) : Sideload it
 
 > [!IMPORTANT]  
 > This method only works on Firefox for PC (or other PC browsers), and will uninstall the add-on when you close the browser.
