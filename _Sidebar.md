@@ -1,4 +1,4 @@
-- [How to install the extension](https://github.com/helloyanis/age-verification-bypass/wiki/Installation.md)
-- [How to use the extension](https://github.com/helloyanis/age-verification-bypass/wiki/Usage.md)
+- [How to install the extension](https://github.com/helloyanis/age-verification-bypass/wiki/Installation)
+- [How to use the extension](https://github.com/helloyanis/age-verification-bypass/wiki/Usage)
 - Website specific information :
     - AliExpress

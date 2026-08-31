@@ -10,7 +10,7 @@
 
 ---
 
-- ✳️ **[AgeChecker.net](https://agechecker.net/demo)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/websites/agechecker.net.md)
+- ✳️ **[AgeChecker.net](https://agechecker.net/demo)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/websites/agechecker.net)
 - ✳️ **[AgeGO](https://agego.com)**
 - ✳️ **[AgeVerif.com](https://demo.ageverif.com/)**
 - ✅ **[AliExpress](https://aliexpress.com/)**
