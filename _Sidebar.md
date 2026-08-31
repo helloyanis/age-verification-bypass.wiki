@@ -1,1 +1,4 @@
-Test sidebar
+- [How to install the extension](https://github.com/helloyanis/age-verification-bypass/wiki/Installation.md)
+- [How to use the extension](https://github.com/helloyanis/age-verification-bypass/wiki/Usage.md)
+- Website specific information :
+    - AliExpress
