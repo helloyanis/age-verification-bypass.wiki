@@ -12,4 +12,4 @@
     - ✅ **[Redgifs](https://redgifs.com)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/redgifs)
     - ✅ **[Spankbang](https://spankbang.com)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/spankbang)
     - ❗ **[Veriff](https://veriff.com)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/veriff)
-    - ❌ **[X / Twitter](https://x.com)** (In progress, soon maybe!)
+    - ✳️ **[X / Twitter](https://x.com)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/x)
