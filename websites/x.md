@@ -12,10 +12,6 @@ This site does not require any action, and should be bypassed whenever the exten
 
 ✅ View sensitive posts when logged in (but not age verified)
 
-✅ View sensitive posts from user's profile page
-
 ❌ Viewing posts while logged out (Will display a notification asking you to log in)
 
 ❌ Sensitive media appear on the profile's media tab
-
-❌ Sensitive posts appear on the for you feed

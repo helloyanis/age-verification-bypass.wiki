@@ -13,6 +13,7 @@
 - ✳️ **[AgeChecker.net](https://agechecker.net/demo)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/agechecker.net)
 - ✳️ **[AgeGO](https://agego.com)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/agego)
 - ✳️ **[AgeVerif.com](https://demo.ageverif.com/)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/ageverif.com)
+- ✅ **[AgeVerification.org](https://demo.ageverif.com/)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/ageverification)
 - ✅ **[AliExpress](https://aliexpress.com/)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/aliexpress)
 - ✅ **[AngeloGodsHack](https://angelogodshackxxx.com/)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/angelogodshack)
 - ✅ **[Bluesky](https://bsky.app)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/bsky)
@@ -20,4 +21,4 @@
 - ✅ **[Redgifs](https://redgifs.com)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/redgifs)
 - ✅ **[Spankbang](https://spankbang.com)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/spankbang)
 - ❗ **[Veriff](https://veriff.com)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/veriff)
-- ✳️ **[X/Twitter](https://x.com)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/x)
+- ✳️ **[X / Twitter](https://x.com)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/x)
