@@ -8,4 +8,4 @@ This site does not require any action, and should be bypassed whenever the exten
 
 ---
 
-✅ Prevent age verification popup for showing (forces the server response to say age verification is `not_needed`)
+✅ Prevent age verification popup from showing (forces the server response to say age verification is `not_needed`)
