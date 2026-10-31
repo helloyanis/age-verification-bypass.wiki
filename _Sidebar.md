@@ -8,6 +8,7 @@
     - ✅ **[AliExpress](https://aliexpress.com/)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/aliexpress)
     - ✅ **[AngeloGodsHack](https://angelogodshackxxx.com/)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/angelogodshack)
     - ✅ **[Bluesky](https://bsky.app)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/bsky)
+    - ✅ **[Freshnewfaces.club](https://freshnewfaces.club)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/freshnewfaces)
     - ✅ **[Mewe](https://mewe.com)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/mewe)
     - ✅ **[Pimpbunny](https://pimpbunny.com)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/pimpbunny)
     - ✳️ **[Reddit](https://reddit.com)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/reddit)
