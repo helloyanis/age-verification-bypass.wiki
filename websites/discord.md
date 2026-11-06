@@ -12,11 +12,16 @@ It's achieved with a combinaison of spoofing an old client so Discord sends you 
 
 ---
 
+> [!IMPORTANT]  
+> In some regions, like the UK and Australia, Discord seems to do additionnal server checks. If you get a `Messages failed to load` error, use a VPN away from those regions, along with the extension! 
+
 ✅ View and use age restricted channels
 
 ✅ View and use age restricted servers
 
-✅ Freely change all settings
+✅ Freely change privacy settings
+
+❌ Exception : Can't change privacy setting for `Show my message content from Discoverable channels on web pages`
 
 ✅ Appear as an adult in your user settings
 
