@@ -22,6 +22,7 @@
 - ✅ **[Freshnewfaces.club](https://freshnewfaces.club)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/freshnewfaces)
 - ✅ **[Latinaspy.com](https://freshnewfaces.club)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/latinaspy)
 - ✅ **[Mewe](https://mewe.com)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/mewe)
+- ✳️ **[Nexusmods](https://www.nexusmods.com/)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/nexusmods)
 - ✅ **[Pimpbunny](https://pimpbunny.com)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/pimpbunny)
 - ✳️ **[Reddit](https://reddit.com)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/reddit)
 - ✅ **[Redgifs](https://redgifs.com)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/redgifs)
