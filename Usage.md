@@ -17,7 +17,7 @@
 - ✅ **[AliExpress](https://aliexpress.com/)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/aliexpress)
 - ✅ **[AngeloGodsHack](https://angelogodshackxxx.com/)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/angelogodshack)
 - ✅ **[Bluesky](https://bsky.app)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/bsky)
-- ✳️ **[Discord.com](https://discord.com/)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/discord)
+- ❗ **[Discord.com](https://discord.com/)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/discord)
 - ✅ **[Erome.com](https://erome.com)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/erome)
 - ✅ **[Freshnewfaces.club](https://freshnewfaces.club)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/freshnewfaces)
 - ✅ **[Latinaspy.com](https://freshnewfaces.club)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/latinaspy)
