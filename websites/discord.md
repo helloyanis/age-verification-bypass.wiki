@@ -15,7 +15,7 @@ It's achieved with a combinaison of spoofing an old client so Discord sends you 
 ---
 
 > [!IMPORTANT]  
-> Discord has recently patched out the method I use! The new bypass is worse, and does not work on mobile.
+> Discord has recently patched out the method I use! The new bypass is worse, and may not work on Firefox for Android.
 
 ✳️ View and use age restricted channels : Can only see the messages that were sent while you were logged in, and after you checked the channel once.
 
