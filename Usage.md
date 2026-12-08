@@ -30,3 +30,4 @@
 - ❗ **[Veriff](https://veriff.com)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/veriff)
 - ✳️ **[Watchpeopledie.tv](https://watchpeopledie.tv)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/watchpeopledie)
 - ✳️ **[X / Twitter](https://x.com)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/x)
+- ✅ **[xnxx](https://xnxx.com)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/xnxx)
