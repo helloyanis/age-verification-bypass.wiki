@@ -1,7 +1,6 @@
 # Reddit age verification bypass
 
-> [!IMPORTANT]
-> Reddit **patched out** the method I used to show NSFW content before! Now it seems to require an age verified account to get post data, otherwise showing a blank page. There's no way I currently know to bypass it anymore. Enough of the age verification shit? [Join Lemmy, the federated and open-source Reddit alternative!](https://join-lemmy.org)
+This site does not require any action, and should be bypassed whenever the extension is active and is able to be bypassed. But there are many different types of verification, this add-on only works for some (see below)
 
 ---
 
@@ -11,7 +10,11 @@
 
 ---
 
-❌ Bypass the age verification check when viewing nsfw subreddits
+✅ Bypass the login popup when viewing nsfw subreddits
+
+✅ Bypass the verification message on post images
+
+✅ Unlock the scroll block happening when these popups show
 
 > [!NOTE]  
 > To bypass the "Account access to Reddit is restricted for minors" popup, clear your browsing data to log out or use a private window!

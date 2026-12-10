@@ -24,7 +24,7 @@
 - ✅ **[Mewe](https://mewe.com)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/mewe)
 - ✳️ **[Nexusmods](https://www.nexusmods.com/)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/nexusmods)
 - ✅ **[Pimpbunny](https://pimpbunny.com)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/pimpbunny)
-- ❌ **[Reddit](https://reddit.com)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/reddit)
+- ✳️ **[Reddit](https://reddit.com)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/reddit)
 - ✅ **[Redgifs](https://redgifs.com)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/redgifs)
 - ✅ **[Spankbang](https://spankbang.com)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/spankbang)
 - ❗ **[Veriff](https://veriff.com)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/veriff)
