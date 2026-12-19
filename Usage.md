@@ -25,7 +25,7 @@
 - ✳️ **[Nexusmods](https://www.nexusmods.com/)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/nexusmods)
 - ✅ **[Pimpbunny](https://pimpbunny.com)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/pimpbunny)
 - ✳️ **[Reddit](https://reddit.com)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/reddit)
-- ✅ **[Redgifs](https://redgifs.com)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/redgifs)
+- ✅ **[Redgifs](https://redgifs.com)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/redgifs) *Only in pre-release!
 - ✅ **[Spankbang](https://spankbang.com)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/spankbang)
 - ❗ **[Veriff](https://veriff.com)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/veriff)
 - ✳️ **[Watchpeopledie.tv](https://watchpeopledie.tv)** : [See wiki for this site](https://github.com/helloyanis/age-verification-bypass/wiki/watchpeopledie)
